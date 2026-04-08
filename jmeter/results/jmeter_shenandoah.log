@@ -1,0 +1,117 @@
+2026-03-22 00:17:58,739 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-03-22 00:17:58,749 INFO o.a.j.JMeter: Loading user properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/user.properties
+2026-03-22 00:17:58,749 INFO o.a.j.JMeter: Loading system properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/system.properties
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: Version 5.6.3
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: java.version=21.0.10
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: os.name=Mac OS X
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: os.arch=aarch64
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: os.version=15.6
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: java.awt.headless=true
+2026-03-22 00:17:58,751 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-03-22 00:17:58,752 INFO o.a.j.JMeter: Available Processors =11
+2026-03-22 00:17:58,755 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-03-22 00:17:58,755 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-03-22 00:17:58,755 INFO o.a.j.JMeter: JMeterHome=/opt/homebrew/Cellar/jmeter/5.6.3/libexec
+2026-03-22 00:17:58,755 INFO o.a.j.JMeter: user.dir  =/Users/demanzverev/gc-benchmark
+2026-03-22 00:17:58,755 INFO o.a.j.JMeter: PWD       =/Users/demanzverev/gc-benchmark
+2026-03-22 00:17:58,757 INFO o.a.j.JMeter: IP: 127.0.0.1 Name: MacBook-Pro-Deman.local FullName: localhost
+2026-03-22 00:17:58,763 INFO o.a.j.s.FileServer: Default base='/Users/demanzverev/gc-benchmark'
+2026-03-22 00:17:58,763 INFO o.a.j.s.FileServer: Set new base='/Users/demanzverev/gc-benchmark/jmeter'
+2026-03-22 00:17:58,828 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-03-22 00:17:58,842 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-03-22 00:17:58,843 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-03-22 00:17:58,844 INFO o.a.j.s.SaveService: Loading file: /Users/demanzverev/gc-benchmark/jmeter/gc_benchmark_test.jmx
+2026-03-22 00:17:58,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-22 00:17:58,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-22 00:17:58,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-22 00:17:58,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-22 00:17:58,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-03-22 00:17:58,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-03-22 00:17:58,881 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-03-22 00:17:58,885 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-03-22 00:17:58,886 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-03-22 00:17:58,886 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-03-22 00:17:58,887 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-03-22 00:17:58,887 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-03-22 00:17:58,904 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-03-22 00:17:58,936 INFO o.a.j.JMeter: Running test (1774127878936)
+2026-03-22 00:17:58,944 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Read Heavy - 80pct GET 20pct POST
+2026-03-22 00:17:58,944 INFO o.a.j.e.StandardJMeterEngine: Starting 20 threads for group Read Heavy - 80pct GET 20pct POST.
+2026-03-22 00:17:58,944 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-03-22 00:17:58,944 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=20 ramp-up=15 delayedStart=false
+2026-03-22 00:17:58,951 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-03-22 00:17:58,951 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-03-22 00:17:58,968 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-1
+2026-03-22 00:17:59,078 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = MacBook-Pro-Deman.local
+2026-03-22 00:17:59,081 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-03-22 00:17:59,081 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-03-22 00:17:59,081 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-03-22 00:17:59,081 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-03-22 00:17:59,081 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-03-22 00:17:59,722 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-2
+2026-03-22 00:17:59,756 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-03-22 00:17:59,756 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-03-22 00:18:00,048 INFO o.a.j.r.Summariser: summary +     10 in 00:00:01 =    9.0/s Avg:    25 Min:     2 Max:    93 Err:     0 (0.00%) Active: 2 Started: 2 Finished: 0
+2026-03-22 00:18:00,468 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-3
+2026-03-22 00:18:01,221 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-4
+2026-03-22 00:18:01,967 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-5
+2026-03-22 00:18:02,716 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-6
+2026-03-22 00:18:03,470 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-7
+2026-03-22 00:18:04,217 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-8
+2026-03-22 00:18:04,966 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-9
+2026-03-22 00:18:05,719 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-10
+2026-03-22 00:18:06,469 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-11
+2026-03-22 00:18:07,219 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-12
+2026-03-22 00:18:07,969 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-13
+2026-03-22 00:18:08,714 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-14
+2026-03-22 00:18:09,465 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-15
+2026-03-22 00:18:10,216 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-16
+2026-03-22 00:18:10,968 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-17
+2026-03-22 00:18:11,717 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-18
+2026-03-22 00:18:12,466 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-19
+2026-03-22 00:18:13,217 INFO o.a.j.t.JMeterThread: Thread started: Read Heavy - 80pct GET 20pct POST 1-20
+2026-03-22 00:18:30,029 INFO o.a.j.r.Summariser: summary +   4511 in 00:00:30 =  150.5/s Avg:     2 Min:     0 Max:    19 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:18:30,029 INFO o.a.j.r.Summariser: summary =   4521 in 00:00:31 =  145.4/s Avg:     2 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:19:00,073 INFO o.a.j.r.Summariser: summary +   5660 in 00:00:30 =  188.4/s Avg:     2 Min:     0 Max:    19 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:19:00,073 INFO o.a.j.r.Summariser: summary =  10181 in 00:01:01 =  166.5/s Avg:     2 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:19:30,009 INFO o.a.j.r.Summariser: summary +   5620 in 00:00:30 =  187.7/s Avg:     3 Min:     0 Max:    19 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:19:30,010 INFO o.a.j.r.Summariser: summary =  15801 in 00:01:31 =  173.5/s Avg:     2 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:20:00,000 INFO o.a.j.r.Summariser: summary +   5643 in 00:00:30 =  188.1/s Avg:     3 Min:     0 Max:    15 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:20:00,001 INFO o.a.j.r.Summariser: summary =  21444 in 00:02:01 =  177.1/s Avg:     2 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:20:30,081 INFO o.a.j.r.Summariser: summary +   5657 in 00:00:30 =  188.1/s Avg:     2 Min:     0 Max:    19 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:20:30,083 INFO o.a.j.r.Summariser: summary =  27101 in 00:02:31 =  179.3/s Avg:     2 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:21:00,022 INFO o.a.j.r.Summariser: summary +   5620 in 00:00:30 =  187.7/s Avg:     3 Min:     0 Max:    21 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:21:00,030 INFO o.a.j.r.Summariser: summary =  32721 in 00:03:01 =  180.7/s Avg:     2 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:21:30,083 INFO o.a.j.r.Summariser: summary +   5640 in 00:00:30 =  187.6/s Avg:     3 Min:     0 Max:    26 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:21:30,088 INFO o.a.j.r.Summariser: summary =  38361 in 00:03:31 =  181.7/s Avg:     3 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:22:00,008 INFO o.a.j.r.Summariser: summary +   5620 in 00:00:30 =  187.8/s Avg:     3 Min:     0 Max:    16 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:22:00,010 INFO o.a.j.r.Summariser: summary =  43981 in 00:04:01 =  182.4/s Avg:     3 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:22:30,036 INFO o.a.j.r.Summariser: summary +   5640 in 00:00:30 =  187.8/s Avg:     3 Min:     0 Max:    18 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-22 00:22:30,037 INFO o.a.j.r.Summariser: summary =  49621 in 00:04:31 =  183.0/s Avg:     3 Min:     0 Max:    93 Err:     0 (0.00%)
+2026-03-22 00:22:58,934 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-9
+2026-03-22 00:22:58,934 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-11
+2026-03-22 00:22:58,935 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-19
+2026-03-22 00:22:58,936 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-3
+2026-03-22 00:22:58,937 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-4
+2026-03-22 00:22:58,937 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-12
+2026-03-22 00:22:58,939 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-20
+2026-03-22 00:22:58,941 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-13
+2026-03-22 00:22:58,942 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-16
+2026-03-22 00:22:58,942 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-6
+2026-03-22 00:22:58,942 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-1
+2026-03-22 00:22:58,942 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-5
+2026-03-22 00:22:58,942 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-8
+2026-03-22 00:22:58,945 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-10
+2026-03-22 00:22:58,946 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-18
+2026-03-22 00:22:58,946 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-15
+2026-03-22 00:22:58,946 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-7
+2026-03-22 00:22:58,947 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-14
+2026-03-22 00:22:58,948 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Read Heavy - 80pct GET 20pct POST 1-2
+2026-03-22 00:22:58,949 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-2
+2026-03-22 00:22:58,949 INFO o.a.j.t.JMeterThread: Thread finished: Read Heavy - 80pct GET 20pct POST 1-17
+2026-03-22 00:22:58,949 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-03-22 00:22:58,950 INFO o.a.j.r.Summariser: summary +   5439 in 00:00:29 =  188.1/s Avg:     3 Min:     0 Max:    19 Err:     0 (0.00%) Active: 0 Started: 20 Finished: 20
+2026-03-22 00:22:58,950 INFO o.a.j.r.Summariser: summary =  55060 in 00:05:00 =  183.5/s Avg:     3 Min:     0 Max:    93 Err:     0 (0.00%)

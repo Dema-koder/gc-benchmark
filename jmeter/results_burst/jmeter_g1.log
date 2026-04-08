@@ -1,0 +1,305 @@
+2026-03-25 22:10:17,378 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-03-25 22:10:17,390 INFO o.a.j.JMeter: Loading user properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/user.properties
+2026-03-25 22:10:17,390 INFO o.a.j.JMeter: Loading system properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/system.properties
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: Version 5.6.3
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: java.version=21.0.10
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: os.name=Mac OS X
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: os.arch=aarch64
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: os.version=15.6
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: java.awt.headless=true
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-03-25 22:10:17,393 INFO o.a.j.JMeter: Available Processors =11
+2026-03-25 22:10:17,398 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-03-25 22:10:17,399 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-03-25 22:10:17,399 INFO o.a.j.JMeter: JMeterHome=/opt/homebrew/Cellar/jmeter/5.6.3/libexec
+2026-03-25 22:10:17,399 INFO o.a.j.JMeter: user.dir  =/Users/demanzverev/gc-benchmark
+2026-03-25 22:10:17,399 INFO o.a.j.JMeter: PWD       =/Users/demanzverev/gc-benchmark
+2026-03-25 22:10:17,400 INFO o.a.j.JMeter: IP: 127.0.0.1 Name: MacBook-Pro-Deman.local FullName: localhost
+2026-03-25 22:10:17,407 INFO o.a.j.s.FileServer: Default base='/Users/demanzverev/gc-benchmark'
+2026-03-25 22:10:17,408 INFO o.a.j.s.FileServer: Set new base='/Users/demanzverev/gc-benchmark/jmeter'
+2026-03-25 22:10:17,486 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-03-25 22:10:17,502 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-03-25 22:10:17,503 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-03-25 22:10:17,504 INFO o.a.j.s.SaveService: Loading file: /Users/demanzverev/gc-benchmark/jmeter/burst_test.jmx
+2026-03-25 22:10:17,530 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-25 22:10:17,531 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-25 22:10:17,531 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-25 22:10:17,531 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-03-25 22:10:17,531 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-03-25 22:10:17,531 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-03-25 22:10:17,548 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-03-25 22:10:17,554 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-03-25 22:10:17,554 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-03-25 22:10:17,554 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-03-25 22:10:17,556 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-03-25 22:10:17,556 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-03-25 22:10:17,576 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-03-25 22:10:17,617 INFO o.a.j.JMeter: Running test (1774465817617)
+2026-03-25 22:10:17,625 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Phase 1 - Normal Load
+2026-03-25 22:10:17,625 INFO o.a.j.e.StandardJMeterEngine: Starting 20 threads for group Phase 1 - Normal Load.
+2026-03-25 22:10:17,625 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-03-25 22:10:17,625 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=20 ramp-up=10 delayedStart=false
+2026-03-25 22:10:17,630 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-03-25 22:10:17,630 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : Phase 2 - Burst x3
+2026-03-25 22:10:17,630 INFO o.a.j.e.StandardJMeterEngine: Starting 60 threads for group Phase 2 - Burst x3.
+2026-03-25 22:10:17,630 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-03-25 22:10:17,630 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=60 ramp-up=5 delayedStart=false
+2026-03-25 22:10:17,642 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-03-25 22:10:17,642 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : Phase 3 - Recovery
+2026-03-25 22:10:17,642 INFO o.a.j.e.StandardJMeterEngine: Starting 20 threads for group Phase 3 - Recovery.
+2026-03-25 22:10:17,642 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-03-25 22:10:17,642 INFO o.a.j.t.ThreadGroup: Starting thread group... number=3 threads=20 ramp-up=10 delayedStart=false
+2026-03-25 22:10:17,644 INFO o.a.j.t.ThreadGroup: Started thread group number 3
+2026-03-25 22:10:17,644 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-03-25 22:10:17,668 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-1
+2026-03-25 22:10:17,780 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = MacBook-Pro-Deman.local
+2026-03-25 22:10:17,783 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-03-25 22:10:17,784 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-03-25 22:10:17,784 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-03-25 22:10:17,784 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-03-25 22:10:17,784 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-03-25 22:10:18,170 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-2
+2026-03-25 22:10:18,670 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-3
+2026-03-25 22:10:19,170 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-4
+2026-03-25 22:10:19,667 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-5
+2026-03-25 22:10:20,168 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-6
+2026-03-25 22:10:20,667 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-7
+2026-03-25 22:10:21,169 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-8
+2026-03-25 22:10:21,669 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-9
+2026-03-25 22:10:22,170 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-10
+2026-03-25 22:10:22,668 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-11
+2026-03-25 22:10:23,164 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-12
+2026-03-25 22:10:23,668 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-13
+2026-03-25 22:10:24,168 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-14
+2026-03-25 22:10:24,668 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-15
+2026-03-25 22:10:25,168 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-16
+2026-03-25 22:10:25,669 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-17
+2026-03-25 22:10:26,166 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-18
+2026-03-25 22:10:26,667 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-19
+2026-03-25 22:10:27,160 INFO o.a.j.t.JMeterThread: Thread started: Phase 1 - Normal Load 1-20
+2026-03-25 22:10:30,017 INFO o.a.j.r.Summariser: summary +   1396 in 00:00:12 =  112.6/s Avg:     4 Min:     0 Max:   139 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-25 22:11:00,103 INFO o.a.j.r.Summariser: summary +   5571 in 00:00:30 =  185.2/s Avg:     4 Min:     0 Max:    32 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-25 22:11:00,105 INFO o.a.j.r.Summariser: summary =   6967 in 00:00:42 =  164.0/s Avg:     4 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:11:30,047 INFO o.a.j.r.Summariser: summary +   5300 in 00:00:30 =  177.0/s Avg:     8 Min:     0 Max:    31 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-03-25 22:11:30,049 INFO o.a.j.r.Summariser: summary =  12267 in 00:01:12 =  169.4/s Avg:     6 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:11:47,621 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-6
+2026-03-25 22:11:47,623 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-9
+2026-03-25 22:11:47,623 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-4
+2026-03-25 22:11:47,625 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-12
+2026-03-25 22:11:47,627 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-15
+2026-03-25 22:11:47,627 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-3
+2026-03-25 22:11:47,627 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-3
+2026-03-25 22:11:47,627 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-1
+2026-03-25 22:11:47,628 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-1
+2026-03-25 22:11:47,628 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-17
+2026-03-25 22:11:47,627 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-13
+2026-03-25 22:11:47,630 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-5
+2026-03-25 22:11:47,630 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-5
+2026-03-25 22:11:47,630 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-7
+2026-03-25 22:11:47,631 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-7
+2026-03-25 22:11:47,630 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-2
+2026-03-25 22:11:47,631 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-2
+2026-03-25 22:11:47,631 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-16
+2026-03-25 22:11:47,631 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-16
+2026-03-25 22:11:47,631 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-20
+2026-03-25 22:11:47,631 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-20
+2026-03-25 22:11:47,632 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-10
+2026-03-25 22:11:47,632 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-10
+2026-03-25 22:11:47,632 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-18
+2026-03-25 22:11:47,632 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-18
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-11
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-11
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-14
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-14
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-8
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-8
+2026-03-25 22:11:47,633 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 1 - Normal Load 1-19
+2026-03-25 22:11:47,634 INFO o.a.j.t.JMeterThread: Thread finished: Phase 1 - Normal Load 1-19
+2026-03-25 22:11:47,636 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-1
+2026-03-25 22:11:47,720 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-2
+2026-03-25 22:11:47,803 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-3
+2026-03-25 22:11:47,888 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-4
+2026-03-25 22:11:47,968 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-5
+2026-03-25 22:11:48,049 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-6
+2026-03-25 22:11:48,133 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-7
+2026-03-25 22:11:48,221 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-8
+2026-03-25 22:11:48,302 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-9
+2026-03-25 22:11:48,386 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-10
+2026-03-25 22:11:48,470 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-11
+2026-03-25 22:11:48,552 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-12
+2026-03-25 22:11:48,635 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-13
+2026-03-25 22:11:48,718 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-14
+2026-03-25 22:11:48,794 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-15
+2026-03-25 22:11:48,876 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-16
+2026-03-25 22:11:48,968 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-17
+2026-03-25 22:11:49,049 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-18
+2026-03-25 22:11:49,128 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-19
+2026-03-25 22:11:49,217 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-20
+2026-03-25 22:11:49,300 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-21
+2026-03-25 22:11:49,383 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-22
+2026-03-25 22:11:49,467 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-23
+2026-03-25 22:11:49,542 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-24
+2026-03-25 22:11:49,632 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-25
+2026-03-25 22:11:49,713 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-26
+2026-03-25 22:11:49,795 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-27
+2026-03-25 22:11:49,879 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-28
+2026-03-25 22:11:49,956 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-29
+2026-03-25 22:11:50,038 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-30
+2026-03-25 22:11:50,130 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-31
+2026-03-25 22:11:50,209 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-32
+2026-03-25 22:11:50,296 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-33
+2026-03-25 22:11:50,377 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-34
+2026-03-25 22:11:50,460 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-35
+2026-03-25 22:11:50,545 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-36
+2026-03-25 22:11:50,624 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-37
+2026-03-25 22:11:50,711 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-38
+2026-03-25 22:11:50,789 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-39
+2026-03-25 22:11:50,874 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-40
+2026-03-25 22:11:50,958 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-41
+2026-03-25 22:11:51,042 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-42
+2026-03-25 22:11:51,123 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-43
+2026-03-25 22:11:51,205 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-44
+2026-03-25 22:11:51,291 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-45
+2026-03-25 22:11:51,373 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-46
+2026-03-25 22:11:51,451 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-47
+2026-03-25 22:11:51,536 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-48
+2026-03-25 22:11:51,620 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-49
+2026-03-25 22:11:51,702 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-50
+2026-03-25 22:11:51,787 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-51
+2026-03-25 22:11:51,867 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-52
+2026-03-25 22:11:51,953 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-53
+2026-03-25 22:11:52,037 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-54
+2026-03-25 22:11:52,122 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-55
+2026-03-25 22:11:52,203 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-56
+2026-03-25 22:11:52,284 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-57
+2026-03-25 22:11:52,372 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-58
+2026-03-25 22:11:52,451 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-59
+2026-03-25 22:11:52,533 INFO o.a.j.t.JMeterThread: Thread started: Phase 2 - Burst x3 2-60
+2026-03-25 22:12:00,000 INFO o.a.j.r.Summariser: summary +  13799 in 00:00:30 =  460.7/s Avg:     3 Min:     0 Max:    61 Err:     0 (0.00%) Active: 60 Started: 80 Finished: 20
+2026-03-25 22:12:00,000 INFO o.a.j.r.Summariser: summary =  26066 in 00:01:42 =  254.6/s Avg:     4 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:12:30,002 INFO o.a.j.r.Summariser: summary +  32507 in 00:00:30 = 1083.5/s Avg:     2 Min:     0 Max:    10 Err:     0 (0.00%) Active: 60 Started: 80 Finished: 20
+2026-03-25 22:12:30,002 INFO o.a.j.r.Summariser: summary =  58573 in 00:02:12 =  442.4/s Avg:     3 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:12:47,585 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-4
+2026-03-25 22:12:47,585 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-14
+2026-03-25 22:12:47,586 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-8
+2026-03-25 22:12:47,586 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-19
+2026-03-25 22:12:47,588 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-18
+2026-03-25 22:12:47,588 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-9
+2026-03-25 22:12:47,589 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-3
+2026-03-25 22:12:47,589 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-41
+2026-03-25 22:12:47,590 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-13
+2026-03-25 22:12:47,590 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-21
+2026-03-25 22:12:47,591 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-53
+2026-03-25 22:12:47,591 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-28
+2026-03-25 22:12:47,592 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-27
+2026-03-25 22:12:47,592 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-34
+2026-03-25 22:12:47,592 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-42
+2026-03-25 22:12:47,593 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-25
+2026-03-25 22:12:47,593 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-2
+2026-03-25 22:12:47,594 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-33
+2026-03-25 22:12:47,594 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-12
+2026-03-25 22:12:47,595 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-29
+2026-03-25 22:12:47,596 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-7
+2026-03-25 22:12:47,596 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-47
+2026-03-25 22:12:47,596 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-17
+2026-03-25 22:12:47,596 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-39
+2026-03-25 22:12:47,597 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-49
+2026-03-25 22:12:47,598 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-36
+2026-03-25 22:12:47,598 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-43
+2026-03-25 22:12:47,600 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-1
+2026-03-25 22:12:47,605 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-57
+2026-03-25 22:12:47,609 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-6
+2026-03-25 22:12:47,609 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-15
+2026-03-25 22:12:47,613 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-22
+2026-03-25 22:12:47,615 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-45
+2026-03-25 22:12:47,615 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-11
+2026-03-25 22:12:47,615 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-40
+2026-03-25 22:12:47,616 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-5
+2026-03-25 22:12:47,618 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-54
+2026-03-25 22:12:47,620 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-56
+2026-03-25 22:12:47,620 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-24
+2026-03-25 22:12:47,620 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-46
+2026-03-25 22:12:47,623 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-58
+2026-03-25 22:12:47,625 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-10
+2026-03-25 22:12:47,625 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-35
+2026-03-25 22:12:47,626 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-30
+2026-03-25 22:12:47,626 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-16
+2026-03-25 22:12:47,629 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-59
+2026-03-25 22:12:47,631 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-31
+2026-03-25 22:12:47,632 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-32
+2026-03-25 22:12:47,634 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-48
+2026-03-25 22:12:47,637 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-23
+2026-03-25 22:12:47,637 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-23
+2026-03-25 22:12:47,638 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-38
+2026-03-25 22:12:47,638 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-38
+2026-03-25 22:12:47,639 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-20
+2026-03-25 22:12:47,639 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-20
+2026-03-25 22:12:47,641 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-44
+2026-03-25 22:12:47,641 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-26
+2026-03-25 22:12:47,641 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-44
+2026-03-25 22:12:47,642 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-26
+2026-03-25 22:12:47,642 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-55
+2026-03-25 22:12:47,642 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-55
+2026-03-25 22:12:47,642 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-37
+2026-03-25 22:12:47,642 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-37
+2026-03-25 22:12:47,646 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-60
+2026-03-25 22:12:47,646 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-52
+2026-03-25 22:12:47,646 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-60
+2026-03-25 22:12:47,646 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-1
+2026-03-25 22:12:47,646 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-52
+2026-03-25 22:12:47,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-50
+2026-03-25 22:12:47,647 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-50
+2026-03-25 22:12:47,650 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 2 - Burst x3 2-51
+2026-03-25 22:12:47,650 INFO o.a.j.t.JMeterThread: Thread finished: Phase 2 - Burst x3 2-51
+2026-03-25 22:12:48,151 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-2
+2026-03-25 22:12:48,645 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-3
+2026-03-25 22:12:49,150 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-4
+2026-03-25 22:12:49,650 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-5
+2026-03-25 22:12:50,149 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-6
+2026-03-25 22:12:50,649 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-7
+2026-03-25 22:12:51,148 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-8
+2026-03-25 22:12:51,652 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-9
+2026-03-25 22:12:52,152 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-10
+2026-03-25 22:12:52,644 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-11
+2026-03-25 22:12:53,148 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-12
+2026-03-25 22:12:53,648 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-13
+2026-03-25 22:12:54,149 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-14
+2026-03-25 22:12:54,646 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-15
+2026-03-25 22:12:55,147 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-16
+2026-03-25 22:12:55,648 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-17
+2026-03-25 22:12:56,148 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-18
+2026-03-25 22:12:56,646 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-19
+2026-03-25 22:12:57,149 INFO o.a.j.t.JMeterThread: Thread started: Phase 3 - Recovery 3-20
+2026-03-25 22:13:00,003 INFO o.a.j.r.Summariser: summary +  20563 in 00:00:30 =  685.4/s Avg:     1 Min:     0 Max:     9 Err:     0 (0.00%) Active: 20 Started: 100 Finished: 80
+2026-03-25 22:13:00,004 INFO o.a.j.r.Summariser: summary =  79136 in 00:02:42 =  487.3/s Avg:     2 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:13:30,010 INFO o.a.j.r.Summariser: summary +   5771 in 00:00:30 =  192.3/s Avg:     0 Min:     0 Max:     3 Err:     0 (0.00%) Active: 20 Started: 100 Finished: 80
+2026-03-25 22:13:30,010 INFO o.a.j.r.Summariser: summary =  84907 in 00:03:12 =  441.3/s Avg:     2 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:14:00,011 INFO o.a.j.r.Summariser: summary +   5763 in 00:00:30 =  192.1/s Avg:     0 Min:     0 Max:     3 Err:     0 (0.00%) Active: 20 Started: 100 Finished: 80
+2026-03-25 22:14:00,012 INFO o.a.j.r.Summariser: summary =  90670 in 00:03:42 =  407.7/s Avg:     2 Min:     0 Max:   139 Err:     0 (0.00%)
+2026-03-25 22:14:17,546 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-20
+2026-03-25 22:14:17,547 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-15
+2026-03-25 22:14:17,549 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-10
+2026-03-25 22:14:17,556 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-11
+2026-03-25 22:14:17,595 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-17
+2026-03-25 22:14:17,600 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-16
+2026-03-25 22:14:17,600 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-2
+2026-03-25 22:14:17,618 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-1
+2026-03-25 22:14:17,620 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-19
+2026-03-25 22:14:17,620 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-12
+2026-03-25 22:14:17,625 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-6
+2026-03-25 22:14:17,625 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-8
+2026-03-25 22:14:17,626 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-5
+2026-03-25 22:14:17,628 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-9
+2026-03-25 22:14:17,630 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-14
+2026-03-25 22:14:17,630 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-13
+2026-03-25 22:14:17,634 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-4
+2026-03-25 22:14:17,637 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-7
+2026-03-25 22:14:17,642 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-3
+2026-03-25 22:14:17,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Phase 3 - Recovery 3-18
+2026-03-25 22:14:17,647 INFO o.a.j.t.JMeterThread: Thread finished: Phase 3 - Recovery 3-18
+2026-03-25 22:14:17,648 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-03-25 22:14:17,651 INFO o.a.j.r.Summariser: summary +   3394 in 00:00:18 =  192.4/s Avg:     0 Min:     0 Max:     2 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2026-03-25 22:14:17,652 INFO o.a.j.r.Summariser: summary =  94064 in 00:04:00 =  391.9/s Avg:     2 Min:     0 Max:   139 Err:     0 (0.00%)
